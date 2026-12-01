@@ -64,7 +64,7 @@ combos {
             display-name = "ADJ";
             bindings = <
                 &trans  &kp EXCL        &kp AT        &kp HASH       &kp DLLR       &kp PRCNT            &kp CARET  &kp AMPS  &kp KP_MULTIPLY  &kp LPAR  &kp RPAR  &trans
-                &trans  &bt BT_SEL 0    &bt BT_SEL 1  &bt BTL_SEL 2  &bt BT_SEL 3   &bt BTL_SEL 4        &kp MINUS  &kp EQUAL &kp LBKT         &kp RBKT  &kp BSLH  &trans
+                &trans  &bt BT_SEL 0    &bt BT_SEL 1  &bt BT_SEL 2   &bt BT_SEL 3   &bt BT_SEL 4         &kp MINUS  &kp EQUAL &kp LBKT         &kp RBKT  &kp BSLH  &trans
                 &trans  &studio_unlock  &trans        &trans         &trans         &trans               &kp UNDER  &kp PLUS  &kp LBRC         &kp RBRC  &kp PIPE  &trans
                                                       &trans &trans &trans                               &trans &trans &trans
             >;

@@ -18,8 +18,23 @@
         };
     };
 
+    behaviors {
+        td0: tap_dance_0 {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            tapping-term-ms = <200>;
+            bindings = <&sl 1>, <&kp LALT>, <&kp RALT>;
+        };
+    };
+
 combos {
         compatible = "zmk,combos";
+        return_combo {
+            timeout-ms = <50>;
+            key-positions = <19 20>;
+            bindings = <&kp RET>;
+        };
+
         esc1_combo {
             timeout-ms = <50>;
             key-positions = <1 2>;
@@ -86,39 +101,39 @@ combos {
         base {
             display-name = "BASE";
             bindings = <
-                &trans  &kp Q        &kp W         &kp E  &kp R  &kp T        &kp Y       &kp U    &kp I      &kp O           &kp P           &trans
-                &trans  &kp A        &kp S         &kp D  &kp F  &kp G        &kp H       &kp J    &kp K      &kp L           &kp SEMI        &trans
-                &trans  &mt LCTRL Z  &mt LSHIFT X  &kp C  &kp V  &kp B        &kp N       &kp M    &kp COMMA  &mt RSHIFT DOT  &mt RCTRL FSLH  &trans
-                                               &kp LGUI &kp LALT &mo 1        &lt 1 SPACE &kp RALT &kp RGUI
+                &none  &kp Q        &kp W         &kp E  &kp R  &kp T        &kp Y       &kp U    &kp I      &kp O           &kp P           &none
+                &none  &kp A        &kp S         &kp D  &kp F  &kp G        &kp H       &kp J    &kp K      &kp L           &kp SEMI        &none
+                &none  &mt LCTRL Z  &mt LSHIFT X  &kp C  &kp V  &kp B        &kp N       &kp M    &kp COMMA  &mt RSHIFT DOT  &mt RCTRL FSLH  &none
+                                               &kp LGUI &kp LALT &mo 1        &kp SPACE   &td0 &kp RGUI
             >;
         };
 
         nav {
             display-name = "NAV";
             bindings = <
-                &trans   &kp N1   &kp N2  &kp N3  &kp N4  &kp N5        &kp N6     &kp N7     &kp N8           &kp N9    &kp N0    &trans
-                &trans   &trans   &trans  &trans  &trans  &trans        &kp LEFT   &kp DOWN   &kp UP           &kp RIGHT &kp APOS  &trans
-                &trans   &trans   &trans  &trans  &trans  &trans        &kp MINUS  &kp EQUAL  &mt RSHIFT LBKT  &kp RBKT  &kp NUBS  &trans
-                                           &trans  &trans &trans        &trans  &trans &trans
+                &none   &kp N1   &kp N2  &kp N3  &kp N4  &kp N5        &kp N6     &kp N7     &kp N8           &kp N9    &kp N0    &none
+                &none   &trans   &trans  &trans  &trans  &trans        &kp LEFT   &kp DOWN   &kp UP           &kp RIGHT &kp APOS  &none
+                &none   &trans   &trans  &trans  &trans  &trans        &kp MINUS  &kp EQUAL  &mt RSHIFT LBKT  &kp RBKT  &kp NUBS  &none
+                                           &trans  &trans &trans        &mo 1  &trans &trans
             >;
         };
 
         sym {
             display-name = "SYM";
             bindings = <
-                &trans &trans &kp F1 &kp F2 &kp F3 &kp F10        &kp C_VOL_DN  &kp C_MUTE  &kp C_VOL_UP  &trans &trans &trans
-                &trans &trans &kp F4 &kp F5 &kp F6 &kp F11        &trans        &trans      &trans        &trans &trans &trans
-                &trans &trans &kp F7 &kp F8 &kp F9 &kp F12        &trans        &trans      &trans        &trans &trans &trans
-                                      &trans &trans &trans        &trans &trans &trans
+                &none &trans &kp F1 &kp F2 &kp F3 &kp F10        &kp C_VOL_DN  &kp C_MUTE  &kp C_VOL_UP  &trans &trans &none
+                &none &trans &kp F4 &kp F5 &kp F6 &kp F11        &trans        &trans      &trans        &trans &trans &none
+                &none &trans &kp F7 &kp F8 &kp F9 &kp F12        &trans        &trans      &trans        &trans &trans &none
+                                      &trans &trans &trans        &sl 1 &trans &trans
             >;
         };
 
         adj {
             display-name = "ADJ";
             bindings = <
-                &trans  &kp EXCL        &kp AT        &kp HASH       &kp DLLR       &kp PRCNT            &kp CARET  &kp AMPS  &kp KP_MULTIPLY  &kp LPAR  &kp RPAR  &trans
-                &trans  &bt BT_SEL 0    &bt BT_SEL 1  &bt BT_SEL 2   &bt BT_SEL 3   &bt BT_SEL 4         &kp MINUS  &kp EQUAL &kp LBKT         &kp RBKT  &kp BSLH  &trans
-                &trans  &studio_unlock  &trans        &trans         &trans         &trans               &kp UNDER  &kp PLUS  &kp LBRC         &kp RBRC  &kp PIPE  &trans
+                &none  &kp EXCL        &kp AT        &kp HASH       &kp DLLR       &kp PRCNT            &kp CARET  &kp AMPS  &kp KP_MULTIPLY  &kp LPAR  &kp RPAR  &none
+                &none  &bt BT_SEL 0    &bt BT_SEL 1  &bt BT_SEL 2   &bt BT_SEL 3   &bt BT_SEL 4         &kp MINUS  &kp EQUAL &kp LBKT         &kp RBKT  &kp BSLH  &none
+                &none  &studio_unlock  &trans        &trans         &trans         &trans               &kp UNDER  &kp PLUS  &kp LBRC         &kp RBRC  &kp PIPE  &none
                                                       &trans &trans &trans                               &trans &trans &trans
             >;
         };
@@ -126,9 +141,9 @@ combos {
         mouse {
             display-name = "MOU";
             bindings = <
-                &trans &trans &trans &trans &trans &trans           &trans &trans &trans &trans &trans &trans
-                &trans &trans &trans &trans &trans &trans           &trans &trans &trans &trans &trans &trans
-                &trans &trans &trans &trans &trans &trans           &trans &trans &trans &trans &trans &trans
+                &none &trans &trans &trans &trans &trans           &trans &trans &trans &trans &trans &none
+                &none &trans &trans &trans &trans &trans           &trans &trans &trans &trans &trans &none
+                &none &trans &trans &trans &trans &trans           &trans &trans &trans &trans &trans &none
                             &mkp MCLK &mkp LCLK &mkp RCLK           &mkp LCLK &mkp RCLK &mkp MCLK
             >;
         };

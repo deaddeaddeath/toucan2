@@ -74,7 +74,7 @@ combos {
 
         tab2_combo {
             timeout-ms = <50>;
-            layers = <0>
+            layers = <0>;
             key-positions = <17 18>;
             bindings = <&kp TAB>;
         };

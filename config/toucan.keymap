@@ -20,10 +20,63 @@
 
 combos {
         compatible = "zmk,combos";
-        esc_combo {
+        esc1_combo {
             timeout-ms = <50>;
-            key-positions = <2 3>;
+            key-positions = <1 2>;
             bindings = <&kp ESC>;
+        };
+        
+        esc2_combo {
+            timeout-ms = <50>;
+            key-positions = <6 7>;
+            bindings = <&kp ESC>;
+        };
+
+        bspc_combo {
+            timeout-ms = <50>;
+            key-positions = <8 9>;
+            bindings = <&kp BSPC>;
+        };
+
+        home_combo {
+            timeout-ms = <50>;
+            layers = <1>;
+            key-positions = <16 17>;
+            bindings = <&kp HOME>;
+        };
+
+        end_combo {
+            timeout-ms = <50>;
+            layers = <1>;
+            key-positions = <18 19>;
+            bindings = <&kp END>;
+        };
+
+        pgdn_combo {
+            timeout-ms = <50>;
+            layers = <1>;
+            key-positions = <16 18>;
+            bindings = <&kp PG_DN>;
+        };
+
+        pgup_combo {
+            timeout-ms = <50>;
+            layers = <1>;
+            key-positions = <17 19>;
+            bindings = <&kp PG_UP>;
+        };
+
+        tab1_combo {
+            timeout-ms = <50>;
+            key-positions = <13 14>;
+            bindings = <&kp TAB>;
+        };
+
+        tab2_combo {
+            timeout-ms = <50>;
+            layers = <0>
+            key-positions = <17 18>;
+            bindings = <&kp TAB>;
         };
     };
 

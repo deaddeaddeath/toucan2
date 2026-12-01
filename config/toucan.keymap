@@ -12,6 +12,7 @@
 / {
     conditional_layers {
         compatible = "zmk,conditional-layers";
+
         tri_layer {
             if-layers = <1 2>;
             then-layer = <3>;
@@ -29,6 +30,7 @@
 
 combos {
         compatible = "zmk,combos";
+
         return_combo {
             timeout-ms = <50>;
             key-positions = <19 20>;
@@ -40,7 +42,7 @@ combos {
             key-positions = <1 2>;
             bindings = <&kp ESC>;
         };
-        
+
         esc2_combo {
             timeout-ms = <50>;
             key-positions = <6 7>;
@@ -124,7 +126,7 @@ combos {
                 &none &trans &kp F1 &kp F2 &kp F3 &kp F10        &kp C_VOL_DN  &kp C_MUTE  &kp C_VOL_UP  &trans &trans &none
                 &none &trans &kp F4 &kp F5 &kp F6 &kp F11        &trans        &trans      &trans        &trans &trans &none
                 &none &trans &kp F7 &kp F8 &kp F9 &kp F12        &trans        &trans      &trans        &trans &trans &none
-                                      &trans &trans &trans        &sl 1 &trans &trans
+                                      &trans &trans &trans        &trans  &trans &trans
             >;
         };
 

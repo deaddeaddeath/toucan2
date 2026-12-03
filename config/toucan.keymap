@@ -25,6 +25,7 @@
             #binding-cells = <0>;
             bindings = <&kp ESC>, <&kp GRAVE>;
             mods = <(MOD_LALT|MOD_RALT)>;
+        };
     };
 
 combos {
